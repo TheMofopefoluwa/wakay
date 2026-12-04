@@ -54,7 +54,6 @@
   "abinbev",
   "able",
   "ably30",
-  "abnormalsecurity",
   "abricareinc",
   "absolutesecurityintl",
   "absurdventures",
@@ -585,7 +584,11 @@
   "via99",
   "ddome",
   "datacor",
-  "energyhub"
+  "energyhub",
+  "climatefirstbank",
+  "wheelhouse",
+  "globalizationpartners",
+  "carrotfertility"
  ],
  "lever": [
   "TrilogyFederal",
@@ -1937,6 +1940,7 @@
   "river",
   "siftstack",
   "rerun",
-  "coder"
+  "coder",
+  "mobilefirst"
  ]
 }
