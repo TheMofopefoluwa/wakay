@@ -635,7 +635,11 @@
   "redcellpartners",
   "lokainc",
   "honehealth",
-  "digible"
+  "digible",
+  "shopltk",
+  "keebo",
+  "oura",
+  "rebuildmanufacturing"
  ],
  "lever": [
   "TrilogyFederal",
@@ -2030,6 +2034,10 @@
   "morpho",
   "hightouch-inc",
   "Watershed",
-  "fellowai"
+  "fellowai",
+  "binalyze",
+  "puzzle-consulting-services",
+  "instructure",
+  "hubstaff"
  ]
 }
