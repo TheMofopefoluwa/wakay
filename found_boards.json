@@ -662,7 +662,8 @@
   "speechify",
   "vettoai",
   "rampanttechnologies",
-  "rise8"
+  "rise8",
+  "planetlabs"
  ],
  "lever": [
   "TrilogyFederal",
@@ -2262,6 +2263,10 @@
   "omniscient",
   "breakmark",
   "maximustribe",
-  "infinity-constellation"
+  "infinity-constellation",
+  "aevius",
+  "reka",
+  "Rasa",
+  "helm-ai"
  ]
 }
