@@ -668,7 +668,12 @@
   "hovercraft",
   "goodwaygroup",
   "pacnyc",
-  "blueland"
+  "blueland",
+  "terzo",
+  "pagerduty",
+  "flowfuse",
+  "parsleyhealth",
+  "honeycomb"
  ],
  "lever": [
   "TrilogyFederal",
@@ -1307,8 +1312,6 @@
   "amo",
   "amperos",
   "Amplitude",
-  "Anagram",
-  "anagram",
   "anara",
   "andela",
   "andercore",
@@ -2288,6 +2291,7 @@
   "replicant",
   "signalfire",
   "viktor",
-  "geordieai"
+  "geordieai",
+  "vitvio"
  ]
 }
