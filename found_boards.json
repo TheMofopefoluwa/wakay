@@ -673,7 +673,9 @@
   "pagerduty",
   "flowfuse",
   "parsleyhealth",
-  "honeycomb"
+  "honeycomb",
+  "aspireio",
+  "fixify"
  ],
  "lever": [
   "TrilogyFederal",
@@ -2293,6 +2295,7 @@
   "geordieai",
   "vitvio",
   "flex",
-  "secfix"
+  "secfix",
+  "pluralis-research"
  ]
 }
