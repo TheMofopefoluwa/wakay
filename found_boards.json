@@ -2319,6 +2319,7 @@
   "doctronic",
   "jump-app",
   "nylas",
-  "Fundingo"
+  "Fundingo",
+  "rnrs.solutions"
  ]
 }
