@@ -691,7 +691,8 @@
   "yipitdatajobs",
   "staffbase",
   "wrike",
-  "dragos"
+  "dragos",
+  "givecampus"
  ],
  "lever": [
   "TrilogyFederal",
@@ -1479,7 +1480,6 @@
   "Perk",
   "tracelabs",
   "edgerunner-ai",
-  "modulate",
   "829studios",
   "A1 Garage Door Service",
   "adapt",
@@ -2325,6 +2325,9 @@
   "Fundingo",
   "rnrs.solutions",
   "pliant",
-  "mystenlabs"
+  "mystenlabs",
+  "SpruceID",
+  "firstwork",
+  "krakentech"
  ]
 }
