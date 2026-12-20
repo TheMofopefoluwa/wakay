@@ -688,7 +688,10 @@
   "remotereferralboardinternaluseonly",
   "onboardmeetings",
   "theknotworldwide",
-  "yipitdatajobs"
+  "yipitdatajobs",
+  "staffbase",
+  "wrike",
+  "dragos"
  ],
  "lever": [
   "TrilogyFederal",
@@ -2320,6 +2323,8 @@
   "jump-app",
   "nylas",
   "Fundingo",
-  "rnrs.solutions"
+  "rnrs.solutions",
+  "pliant",
+  "mystenlabs"
  ]
 }
