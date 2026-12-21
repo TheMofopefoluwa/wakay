@@ -316,6 +316,7 @@
   "machinify",
   "joist-ai",
   "modulate",
-  "SunnyData"
+  "SunnyData",
+  "squad"
  ]
 }
