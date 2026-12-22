@@ -138,7 +138,8 @@
   "runwayml",
   "defenseunicorns",
   "interwellhealth",
-  "helmai"
+  "helmai",
+  "airia"
  ],
  "lever": [
   "NexGenAnimalHealth",
@@ -318,6 +319,8 @@
   "joist-ai",
   "modulate",
   "SunnyData",
-  "squad"
+  "squad",
+  "deel",
+  "Deel"
  ]
 }
