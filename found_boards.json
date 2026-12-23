@@ -250,7 +250,6 @@
   "alethea",
   "allegro",
   "allwebleads",
-  "altanaai",
   "amaehealth",
   "amperon",
   "amplemarket",
@@ -694,7 +693,8 @@
   "reolink",
   "goop",
   "rdstation",
-  "valtech"
+  "valtech",
+  "remotewoman"
  ],
  "lever": [
   "TrilogyFederal",
@@ -2338,6 +2338,7 @@
   "signalwire",
   "Jasper AI",
   "titan-ai",
-  "kestra"
+  "kestra",
+  "Jellyfish"
  ]
 }
