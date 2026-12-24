@@ -2340,6 +2340,7 @@
   "titan-ai",
   "kestra",
   "Jellyfish",
-  "opendr"
+  "opendr",
+  "embeddable"
  ]
 }
