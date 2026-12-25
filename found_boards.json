@@ -1183,7 +1183,8 @@
   "JetBridge",
   "firemon",
   "benchsci",
-  "getcircuit"
+  "getcircuit",
+  "levelup"
  ],
  "ashby": [
   "1password",
@@ -2034,12 +2035,10 @@
   "decagon",
   "dedalus-labs",
   "deepl",
-  "Deepnote",
   "deepslate",
   "definelycareers",
   "delfa",
   "delinea",
-  "delphi",
   "delplayagroup",
   "demandbase",
   "Soulside AI",
