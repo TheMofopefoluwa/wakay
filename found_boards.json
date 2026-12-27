@@ -2346,6 +2346,7 @@
   "kestra",
   "Jellyfish",
   "opendr",
-  "embeddable"
+  "embeddable",
+  "doit"
  ]
 }
